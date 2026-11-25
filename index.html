@@ -402,6 +402,41 @@
         </div>
       </article>
 
+      <!-- ── O'Tacos — Caisse (POS) ── -->
+      <article class="card reveal" data-cat="web">
+        <div class="thumb">
+          <span class="cat">Projet entreprise · JavaScript</span>
+          <span class="badge">En production (démo)</span>
+          <span aria-hidden="true">🌮</span>
+        </div>
+        <div class="body">
+          <h3>O'Tacos — Caisse</h3>
+          <div class="meta"><span>2026</span><span>Projet en entreprise (alternance)</span><span>HTML / CSS / JavaScript</span></div>
+          <p class="desc">
+            Application de caisse (point de vente) pour O'Tacos : prise de commande par catégories
+            (tacos à composer, tacos du Chef, crousty, bowls, desserts, boissons, finger food, sauces),
+            composition personnalisée, panier, encaissement (carte, espèces, ticket resto, chèque)
+            avec rendu monnaie, mise en attente, puis fonctions d'administration : réimpression de ticket,
+            correction du mode de paiement, validation du gaspillage, gestion des ruptures de stock.
+            Zéro serveur, zéro dépendance : tout reste dans le navigateur.
+          </p>
+          <div class="stats">
+            <span class="stat">8 catégories</span>
+            <span class="stat">POS complet</span>
+            <span class="stat">0 dépendance</span>
+            <span class="stat">localStorage</span>
+          </div>
+          <div class="tags">
+            <span>JavaScript</span><span>localStorage</span><span>Responsive</span><span>POS</span><span>Accessibilité</span>
+          </div>
+          <div class="links">
+            <a href="#projet-otacos">Détail du projet</a>
+            <a href="https://github.com/roytitli-pro/Ma-vie/tree/main/otacos-pos" title="Code source de O'Tacos — Caisse">Code ↗</a>
+            <a href="apps/otacos-pos/">Démo ↗</a>
+          </div>
+        </div>
+      </article>
+
       <!-- ── Outils Python + tests ── -->
       <article class="card reveal" data-cat="python">
         <div class="thumb">
@@ -885,6 +920,42 @@
             l'algorithme mais la <strong>fonction d'évaluation</strong> : sans elle, l'IA joue
             légalement mais bêtement. Calibrer les poids (4 alignés = +100, 3 = +5, 2 = +2,
             et les pénalités pour l'adversaire) a demandé plusieurs itérations de test.
+          </p>
+        </div>
+      </details>
+
+      <details class="deep reveal" id="projet-otacos" data-cat="web">
+        <summary>📂 O'Tacos — Caisse : un point de vente complet dans le navigateur</summary>
+        <div class="deep-body">
+          <h4>Le contexte</h4>
+          <p>
+            Projet réalisé en entreprise pendant l'alternance chez O'Tacos : une application de caisse
+            (point de vente) utilisable sur tablette, sans serveur ni installation, tout dans le
+            navigateur. L'objectif est de gérer la prise de commande, l'encaissement et les fonctions
+            d'administration (tickets, corrections, gaspillage, disponibilités) en autonomie.
+          </p>
+
+          <h4>Fonctionnalités principales</h4>
+          <ul class="bul">
+            <li><strong>Catalogue par catégories</strong> : tacos à composer, tacos du Chef, crousty, bowls, desserts, boissons, finger food, sauces.</li>
+            <li><strong>Composition personnalisée</strong> : taille (M/L/XL), choix des viandes, sauce, garnitures et suppléments, avec calcul du prix.</li>
+            <li><strong>Panier et modes</strong> : sur place / à emporter, mise en attente d'une commande, ajout/retrait d'articles.</li>
+            <li><strong>Encaissement</strong> : carte, espèces, ticket restaurant, chèque, avec calcul du rendu monnaie.</li>
+            <li><strong>Administration</strong> : réimpression de ticket, correction du mode de paiement (avec historique), validation du gaspillage, gestion des ruptures de stock.</li>
+          </ul>
+
+          <h4>Contraintes techniques</h4>
+          <ul class="bul">
+            <li><strong>Zéro dépendance</strong> : HTML, CSS et JavaScript vanilla, aucun framework ni build.</li>
+            <li><strong>Persistance locale</strong> : toutes les données (commandes, stock) sont stockées dans le localStorage du navigateur.</li>
+            <li><strong>Interface POS</strong> : pensée pour une utilisation rapide sur tablette, avec gros boutons et navigation par catégories.</li>
+          </ul>
+
+          <h4>Ce que ça m'a appris</h4>
+          <p>
+            Concevoir une application métier complète de bout en bout, penser l'ergonomie d'un POS
+            (rapidité, gros boutons, flux de caisse), gérer l'état et la persistance locale, et
+            structurer le code pour rester maintenable sans framework.
           </p>
         </div>
       </details>
