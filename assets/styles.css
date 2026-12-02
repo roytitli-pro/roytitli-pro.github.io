@@ -133,9 +133,9 @@ ul,ol{list-style:none}
 }
 .brand small{display:block;font-weight:500;font-size:.7rem;color:var(--muted);letter-spacing:.02em;white-space:nowrap}
 
-.nav{margin-left:auto;display:flex;align-items:center;gap:2px;flex-shrink:0}
+.nav{margin-left:auto;display:flex;align-items:center;gap:1px;flex-shrink:0}
 .nav a{
-  padding:8px 13px;border-radius:99px;font-size:.9rem;font-weight:600;color:var(--ink-2);
+  padding:8px 9px;border-radius:99px;font-size:.82rem;font-weight:600;color:var(--ink-2);
   transition:background .18s,color .18s;white-space:nowrap;
 }
 .nav a:hover{background:var(--acc-soft);color:var(--acc)}
@@ -168,7 +168,7 @@ html:not(.is-local) .local-only{display:none !important}
 .burger[aria-expanded="true"] i:nth-child(2){opacity:0}
 .burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
 
-@media (max-width:860px){
+@media (max-width:1120px){
   .burger{display:flex}
   .nav{
     position:absolute;top:70px;left:12px;right:12px;flex-direction:column;align-items:stretch;gap:4px;
@@ -389,6 +389,34 @@ td:first-child{font-weight:700}
 .tl-item h3{font-size:1.04rem;margin-bottom:4px}
 .tl-item .where{font-size:.84rem;color:var(--muted);font-weight:600;margin-bottom:8px}
 .tl-item p{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 13 bis. Parcours scolaire / professionnel ---------- */
+.parcours + .parcours{padding-top:0}
+.parcours-pro .timeline::before{background:linear-gradient(var(--acc-2),var(--acc),transparent)}
+.parcours-pro .tl-item::before{border-color:var(--acc-2);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc-2) 12%, transparent)}
+.parcours-pro .tl-when{color:var(--acc-2)}
+
+/* ---------- 13 ter. Veille ---------- */
+.veille-content{display:grid;gap:20px;max-width:920px}
+.veille-content .card .thumb{height:160px}
+
+/* ---------- 13 quater. Certifications ---------- */
+.certifs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.certif{
+  display:flex;gap:16px;align-items:flex-start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:24px;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.certif:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:color-mix(in srgb,var(--acc) 40%, var(--line))}
+.certif .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--acc-soft);flex-shrink:0;
+}
+.certif .k{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:5px}
+.certif h3{font-size:1.02rem;margin-bottom:8px}
+.certif p{font-size:.88rem;color:var(--ink-2);margin-bottom:13px}
+.certif > div:last-child{min-width:0}
+#certifications .draft-block{max-width:920px}
 
 /* ---------- 14. Champs à compléter ---------- */
 .draft{

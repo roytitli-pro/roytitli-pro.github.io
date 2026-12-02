@@ -27,7 +27,7 @@
 <meta property="og:image" content="assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="stylesheet" href="assets/styles.css?v=20261119">
+<link rel="stylesheet" href="assets/styles.css?v=20261202">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%91%BB%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -53,9 +53,12 @@
 
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <a href="#apropos">À propos</a>
-      <a href="#competences">Compétences</a>
+      <a href="#parcours-scolaire">Scolaire</a>
+      <a href="#parcours-professionnel">Pro</a>
       <a href="#projets">Projets</a>
-      <a href="#parcours">Parcours</a>
+      <a href="#veille">Veille</a>
+      <a href="#competences">Compétences</a>
+      <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
     </nav>
 
@@ -176,79 +179,77 @@
   </div>
 </section>
 
-<!-- ══════════════════ COMPÉTENCES ══════════════════ -->
-<section id="competences">
+<!-- ══════════════════ PARCOURS SCOLAIRE ══════════════════ -->
+<section id="parcours-scolaire" class="parcours parcours-scolaire">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">✦ Compétences</span>
-      <h2>Ce que je sais faire</h2>
-      <p>Les compétences sont classées par ce que je maîtrise réellement, pas par ce que j'ai vu en cours.</p>
+      <span class="eyebrow">✦ Parcours scolaire</span>
+      <h2>Ma formation</h2>
+      <p>Le socle académique : un bac général spécialité Maths et NSI, puis un BTS SIO option SLAM en alternance.</p>
     </div>
 
-    <div class="skills">
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">⚙️</div>
-        <h3>Back-end PHP</h3>
-        <div class="niveau">Solide</div>
-        <p>Architecture MVC complète, POO (héritage, interfaces, singleton), PDO avec requêtes préparées, sessions et routage.</p>
-        <div class="tags"><span>PHP 8</span><span>MVC</span><span>POO</span><span>PDO</span><span>Composer <span class="draft">?</span></span></div>
-      </article>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-when">2025 → 2027</div>
+        <h3>BTS SIO SLAM — 2<sup>e</sup> année</h3>
+        <div class="where">En alternance · Île-de-France</div>
+        <p data-edit>
+          Filière développement : algorithmique, programmation objet, bases de données, web, réseaux,
+          cybersécurité. Les projets Fair'repair, Ma Vie Admin et la veille passkeys sont les travaux
+          menés dans ce cadre.
+        </p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-when">2022 → 2025</div>
+        <h3>Bac général — spécialité Maths et NSI</h3>
+        <div class="where">Numérique et sciences informatiques</div>
+        <p data-edit>
+          La spécialité NSI a donné le socle : algorithmique, structures de données et bases de
+          programmation. L'autodidactisme a commencé avant, au collège.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">🗄️</div>
-        <h3>Bases de données</h3>
-        <div class="niveau">Solide</div>
-        <p>Conception Merise (MCD → MLD → MPD), normalisation, contraintes d'intégrité, index, jointures et agrégations.</p>
-        <div class="tags"><span>MySQL</span><span>SQL</span><span>Merise</span><span>Modélisation</span></div>
-      </article>
+<!-- ══════════════════ PARCOURS PROFESSIONNEL ══════════════════ -->
+<section id="parcours-professionnel" class="parcours parcours-pro">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Parcours professionnel</span>
+      <h2>Mes expériences</h2>
+      <p>L'alternance et les expériences en entreprise qui complètent la formation.</p>
+    </div>
 
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">🎨</div>
-        <h3>Front-end</h3>
-        <div class="niveau">À consolider</div>
-        <p>HTML5 sémantique, CSS moderne (variables, <code>clamp()</code>, flexbox, grid, responsive) et JavaScript DOM sans dépendance.</p>
-        <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span><span>Accessibilité</span></div>
-      </article>
-
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">🔐</div>
-        <h3>Sécurité applicative</h3>
-        <div class="niveau">Solide</div>
-        <p>OWASP : XSS, injections SQL, hachage bcrypt, limitation de force brute, contrôle d'accès par rôle, validation des fichiers.</p>
-        <div class="tags"><span>XSS</span><span>SQLi</span><span>bcrypt</span><span>RGPD</span><span>HTTPS</span></div>
-      </article>
-
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">🌐</div>
-        <h3>Réseaux &amp; systèmes</h3>
-        <div class="niveau">Intermédiaire</div>
-        <p>Configuration Cisco IOS, routage statique, VLSM, DHCP avec relais, segmentation VLAN, maquettes virtuelles multi-LAN.</p>
-        <div class="tags"><span>Cisco IOS</span><span>VLSM</span><span>DHCP</span><span>TCP/IP</span><span>VMware</span></div>
-      </article>
-
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">🐍</div>
-        <h3>Python &amp; outillage</h3>
-        <div class="niveau">Intermédiaire</div>
-        <p>Scripts d'automatisation : parsing de formats, migration de données, génération de documentation, gestion d'options CLI.</p>
-        <div class="tags"><span>Python 3</span><span>JSON</span><span>Regex</span><span>CLI</span><span>Bash</span></div>
-      </article>
-
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">🧪</div>
-        <h3>Tests &amp; qualité</h3>
-        <div class="niveau">Intermédiaire</div>
-        <p>Tests automatisés en environnement headless sur des stubs DOM : 13 suites de tests de non-régression couvrant les calculs métier.</p>
-        <div class="tags"><span>Tests unitaires</span><span>Headless (gjs)</span><span>Non-régression</span><span>Git</span></div>
-      </article>
-
-      <article class="skill reveal">
-        <div class="ico" aria-hidden="true">🗣️</div>
-        <h3>Soft skills</h3>
-        <div class="niveau">En pratique</div>
-        <p>Documentation pour que mes interlocuteurs comprennent (cahier des charges, guides de code, README), et explication technique en français.</p>
-        <div class="tags"><span>Documentation</span><span>Communication</span><span>Analyse de besoins</span><span>Autonomie</span></div>
-      </article>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-when">Depuis mai 2026</div>
+        <h3>Alternance — Otacos</h3>
+        <div class="where">Contrat d'alternance · en cours</div>
+        <p data-edit>
+          Alternance menée en parallèle de la deuxième année de BTS SIO SLAM : activité
+          professionnelle en entreprise et formation en cours. Réalisations : application de caisse
+          (point de vente) O'Tacos et refonte moderne du site français.
+        </p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-when">2023 → 2024</div>
+        <h3>Caissière — Tacos Shake</h3>
+        <div class="where">Sevran · septembre 2023 – juin 2024</div>
+        <p data-edit>
+          Gestion de la caisse et des transactions avec rigueur, accueil et service client en
+          période de forte affluence. Le sens du relationnel et de la fiabilité vient de là.
+        </p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-when">Décembre 2021</div>
+        <h3>Bénévole — collecte de fonds</h3>
+        <div class="where">Croix-Rouge · Paris</div>
+        <p data-edit>
+          Collecte de fonds et échanges avec le public : communication orale, écoute active et
+          adaptation du discours à chaque interlocuteur, en équipe.
+        </p>
+      </div>
     </div>
   </div>
 </section>
@@ -523,35 +524,6 @@
           </div>
           <div class="links">
             <a href="#projet-reseau">Détail du projet</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ── Veille ── -->
-      <article class="card reveal" data-cat="analyse">
-        <div class="thumb">
-          <span class="cat">Veille · Cybersécurité</span>
-          <span aria-hidden="true">🔐</span>
-        </div>
-        <div class="body">
-          <h3>Veille : passkeys &amp; IA</h3>
-          <div class="meta"><span>2025 – 2026</span><span>Projet de veille BTS</span><span>Recherche documentaire</span></div>
-          <p class="desc">
-            Veille d'un an sur l'évolution des passkeys (FIDO2 / WebAuthn) et l'authentification des
-            agents IA. Chaque chiffre est relié à sa source primaire, et chaque affirmation est
-            assortie de sa limite méthodologique plutôt que d'être citée hors contexte.
-          </p>
-          <div class="stats">
-            <span class="stat">25 sources sourcées</span>
-            <span class="stat">12 mois couverts</span>
-            <span class="stat">6 corrections de mythes</span>
-          </div>
-          <div class="tags">
-            <span>WebAuthn</span><span>FIDO2</span><span>OAuth 2.1</span><span>MCP</span><span>Analyse critique</span><span>Veille</span>
-          </div>
-          <div class="links">
-            <a href="#projet-veille">Détail du projet</a>
-            <a href="https://github.com/roytitli-pro/roytitli-pro.github.io/blob/main/code/veille/veille-passkeys-ia.md" title="La veille complète, datée et sourcée">Lire la veille ↗</a>
           </div>
         </div>
       </article>
@@ -1148,41 +1120,6 @@
         </div>
       </details>
 
-      <details class="deep reveal" id="projet-veille" data-cat="analyse">
-        <summary>📂 Veille « passkeys &amp; IA » — 12 mois, 25 sources, et le refus des raccourcis</summary>
-        <div class="deep-body">
-          <h4>Pourquoi ce sujet</h4>
-          <p>
-            Les passkeys sont annoncés comme la fin du mot de passe. La réalité est plus subtile :
-            ils protègent très bien contre le vol d'identifiants, mais pas contre le vol de session,
-            ni contre une attaque par relais, ni contre un appareil compromis. C'est précisément
-            l'écart entre le discours et les faits qui rend le sujet intéressant.
-          </p>
-
-          <h4>Méthode</h4>
-          <ul class="bul">
-            <li>Relevé chronologique de 25 événements majeurs sur 12 mois, chacun avec sa source primaire et une note de pertinence.</li>
-            <li>Chaque chiffre est accompagné de ce qu'il faut dire dessus : qui l'a produit, sur quelles données, et ce qu'il ne prouve pas. Un « 5 milliards de passkeys » et un « 54 % de clic sur un phishing généré par IA » ne sont pas comparables à un taux universel.</li>
-            <li>Repérage systematic des contre-exemples et des nuances, y compris quand elles contredisent la nouveauté.</li>
-          </ul>
-
-          <h4>Ce que la veille corrige</h4>
-          <ul class="bul">
-            <li>« Sans mot de passe » ne veut pas dire « sans authentification ni risque ».</li>
-            <li>OAuth est un protocole d'<em>autorisation</em>, pas d'authentification : les deux se confondent constamment dans les discussions.</li>
-            <li>Un mot de passe fort n'empêche ni une attaque par relais, ni l'inscription frauduleuse d'une seconde méthode, ni le vol d'un jeton déjà obtenu.</li>
-            <li>Le nouveau problème n'est plus d'authentifier un humain, mais d'<em>autoriser un agent</em> : identité, délégation bornée, consentement vérifiable, traçabilité, révocation.</li>
-          </ul>
-
-          <h4>Ce que j'en retiens pour mon travail</h4>
-          <p>
-            C'est ce document qui m'a fait utiliser <code>password_hash()</code> partout, vérifier
-            l'audience des jetons, et réduire la surface d'attaque plutôt que d'ajouter des couches.
-            Une veille sert à ça : pas à accumuler des liens, mais à changer une décision technique.
-          </p>
-        </div>
-      </details>
-
       <details class="deep reveal" id="projet-php" data-cat="backend">
         <summary>📂 Gestion des Étudiants — sessions PHP, validation et échappement</summary>
         <div class="deep-body">
@@ -1296,98 +1233,200 @@
   </div>
 </section>
 
-<!-- ══════════════════ PARCOURS ══════════════════ -->
-<section id="parcours">
+<!-- ══════════════════ VEILLE ══════════════════ -->
+<section id="veille">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">✦ Parcours</span>
-      <h2>Mon chemin</h2>
-      <p>La formation, les projets et les expériences qui ont construit ma façon de travailler.</p>
+      <span class="eyebrow">✦ Veille</span>
+      <h2>Veille technologique</h2>
+      <p>Une veille d'un an sur les passkeys, l'authentification et les agents IA — sourcée, datée et reliée à des décisions techniques.</p>
     </div>
 
-    <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-when">2025 → 2027</div>
-        <h3>BTS SIO SLAM — 2<sup>e</sup> année</h3>
-        <div class="where">En alternance · Île-de-France</div>
-        <p data-edit>
-          Filière développement : algorithmique, programmation objet, bases de données, web, réseaux,
-          cybersécurité. Les projets Fair'repair, Ma Vie Admin et la veille passkeys sont les travaux
-          menés dans ce cadre.
-        </p>
-      </div>
+    <div class="veille-content">
+<!-- ── Veille ── -->
+      <article class="card reveal">
+        <div class="thumb">
+          <span class="cat">Veille · Cybersécurité</span>
+          <span aria-hidden="true">🔐</span>
+        </div>
+        <div class="body">
+          <h3>Veille : passkeys &amp; IA</h3>
+          <div class="meta"><span>2025 – 2026</span><span>Projet de veille BTS</span><span>Recherche documentaire</span></div>
+          <p class="desc">
+            Veille d'un an sur l'évolution des passkeys (FIDO2 / WebAuthn) et l'authentification des
+            agents IA. Chaque chiffre est relié à sa source primaire, et chaque affirmation est
+            assortie de sa limite méthodologique plutôt que d'être citée hors contexte.
+          </p>
+          <div class="stats">
+            <span class="stat">25 sources sourcées</span>
+            <span class="stat">12 mois couverts</span>
+            <span class="stat">6 corrections de mythes</span>
+          </div>
+          <div class="tags">
+            <span>WebAuthn</span><span>FIDO2</span><span>OAuth 2.1</span><span>MCP</span><span>Analyse critique</span><span>Veille</span>
+          </div>
+          <div class="links">
+            <a href="#projet-veille">Détail du projet</a>
+            <a href="https://github.com/roytitli-pro/roytitli-pro.github.io/blob/main/code/veille/veille-passkeys-ia.md" title="La veille complète, datée et sourcée">Lire la veille ↗</a>
+          </div>
+        </div>
+      </article>
 
-      <div class="tl-item reveal">
-        <div class="tl-when">Depuis mai 2026</div>
-        <h3>Alternance — Otacos</h3>
-        <div class="where">Contrat d'alternance · en cours</div>
-        <p data-edit>
-          Alternance menée en parallèle de la deuxième année de BTS SIO SLAM : activité
-          professionnelle en entreprise et formation en cours. Réalisations : application de caisse
-          (point de vente) O'Tacos et refonte moderne du site français.
-        </p>
-      </div>
+      
+      <details class="deep reveal" id="projet-veille">
+        <summary>📂 Veille « passkeys &amp; IA » — 12 mois, 25 sources, et le refus des raccourcis</summary>
+        <div class="deep-body">
+          <h4>Pourquoi ce sujet</h4>
+          <p>
+            Les passkeys sont annoncés comme la fin du mot de passe. La réalité est plus subtile :
+            ils protègent très bien contre le vol d'identifiants, mais pas contre le vol de session,
+            ni contre une attaque par relais, ni contre un appareil compromis. C'est précisément
+            l'écart entre le discours et les faits qui rend le sujet intéressant.
+          </p>
 
-      <div class="tl-item reveal">
-        <div class="tl-when">2026</div>
-        <h3>Projet Fair'repair — de l'idée à la version finale</h3>
-        <div class="where">Projet de BTS · PHP / MySQL</div>
-        <p data-edit>
-          Réécriture complète du projet en MVC orienté objet après une première version
-          procédurale : routeur centralisé, 11 contrôleurs, 7 modèles, base de données à 8 tables,
-          paiement et géolocalisation. Rédaction d'un guide du code de 33 pages pour le projet.
-        </p>
-      </div>
+          <h4>Méthode</h4>
+          <ul class="bul">
+            <li>Relevé chronologique de 25 événements majeurs sur 12 mois, chacun avec sa source primaire et une note de pertinence.</li>
+            <li>Chaque chiffre est accompagné de ce qu'il faut dire dessus : qui l'a produit, sur quelles données, et ce qu'il ne prouve pas. Un « 5 milliards de passkeys » et un « 54 % de clic sur un phishing généré par IA » ne sont pas comparables à un taux universel.</li>
+            <li>Repérage systematic des contre-exemples et des nuances, y compris quand elles contredisent la nouveauté.</li>
+          </ul>
 
-      <div class="tl-item reveal">
-        <div class="tl-when">2026</div>
-        <h3>Projets personnels et outillage</h3>
-        <div class="where">HTML / JavaScript · Python</div>
-        <p data-edit>
-          Ma Vie Admin (application de gestion 100 % locale, 2 273 lignes), une boîte à outils
-          Python de 739 lignes et 13 suites de tests automatisés pour vérifier l'application.
-        </p>
-      </div>
+          <h4>Ce que la veille corrige</h4>
+          <ul class="bul">
+            <li>« Sans mot de passe » ne veut pas dire « sans authentification ni risque ».</li>
+            <li>OAuth est un protocole d'<em>autorisation</em>, pas d'authentification : les deux se confondent constamment dans les discussions.</li>
+            <li>Un mot de passe fort n'empêche ni une attaque par relais, ni l'inscription frauduleuse d'une seconde méthode, ni le vol d'un jeton déjà obtenu.</li>
+            <li>Le nouveau problème n'est plus d'authentifier un humain, mais d'<em>autoriser un agent</em> : identité, délégation bornée, consentement vérifiable, traçabilité, révocation.</li>
+          </ul>
 
-      <div class="tl-item reveal">
-        <div class="tl-when">2026</div>
-        <h3>Réseaux et infrastructures</h3>
-        <div class="where">Cisco IOS · Packet Tracer · VMware</div>
-        <p data-edit>
-          Labo à trois LAN avec routage statique, VLSM et DHCP multi-serveurs, monté sur machines
-          virtuelles Windows Server, plus sept maquettes Packet Tracer sur le routage et RIP.
-        </p>
-      </div>
+          <h4>Ce que j'en retiens pour mon travail</h4>
+          <p>
+            C'est ce document qui m'a fait utiliser <code>password_hash()</code> partout, vérifier
+            l'audience des jetons, et réduire la surface d'attaque plutôt que d'ajouter des couches.
+            Une veille sert à ça : pas à accumuler des liens, mais à changer une décision technique.
+          </p>
+        </div>
+      </details>
 
-      <div class="tl-item reveal">
-        <div class="tl-when">2022 → 2025</div>
-        <h3>Bac général — spécialité Maths et NSI</h3>
-        <div class="where">Numérique et sciences informatiques</div>
-        <p data-edit>
-          La spécialité NSI a donné le socle : algorithmique, structures de données et bases de
-          programmation. L'autodidactisme a commencé avant, au collège.
-        </p>
-      </div>
+    </div>
+  </div>
+</section>
 
-      <div class="tl-item reveal">
-        <div class="tl-when">2023 → 2024</div>
-        <h3>Caissière — Tacos Shake</h3>
-        <div class="where">Sevran · septembre 2023 – juin 2024</div>
-        <p data-edit>
-          Gestion de la caisse et des transactions avec rigueur, accueil et service client en
-          période de forte affluence. Le sens du relationnel et de la fiabilité vient de là.
-        </p>
-      </div>
+<!-- ══════════════════ COMPÉTENCES ══════════════════ -->
+<section id="competences">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Compétences</span>
+      <h2>Ce que je sais faire</h2>
+      <p>Les compétences sont classées par ce que je maîtrise réellement, pas par ce que j'ai vu en cours.</p>
+    </div>
 
-      <div class="tl-item reveal">
-        <div class="tl-when">Décembre 2021</div>
-        <h3>Bénévole — collecte de fonds</h3>
-        <div class="where">Croix-Rouge · Paris</div>
-        <p data-edit>
-          Collecte de fonds et échanges avec le public : communication orale, écoute active et
-          adaptation du discours à chaque interlocuteur, en équipe.
-        </p>
-      </div>
+    <div class="skills">
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">⚙️</div>
+        <h3>Back-end PHP</h3>
+        <div class="niveau">Solide</div>
+        <p>Architecture MVC complète, POO (héritage, interfaces, singleton), PDO avec requêtes préparées, sessions et routage.</p>
+        <div class="tags"><span>PHP 8</span><span>MVC</span><span>POO</span><span>PDO</span><span>Composer <span class="draft">?</span></span></div>
+      </article>
+
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">🗄️</div>
+        <h3>Bases de données</h3>
+        <div class="niveau">Solide</div>
+        <p>Conception Merise (MCD → MLD → MPD), normalisation, contraintes d'intégrité, index, jointures et agrégations.</p>
+        <div class="tags"><span>MySQL</span><span>SQL</span><span>Merise</span><span>Modélisation</span></div>
+      </article>
+
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">🎨</div>
+        <h3>Front-end</h3>
+        <div class="niveau">À consolider</div>
+        <p>HTML5 sémantique, CSS moderne (variables, <code>clamp()</code>, flexbox, grid, responsive) et JavaScript DOM sans dépendance.</p>
+        <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span><span>Accessibilité</span></div>
+      </article>
+
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">🔐</div>
+        <h3>Sécurité applicative</h3>
+        <div class="niveau">Solide</div>
+        <p>OWASP : XSS, injections SQL, hachage bcrypt, limitation de force brute, contrôle d'accès par rôle, validation des fichiers.</p>
+        <div class="tags"><span>XSS</span><span>SQLi</span><span>bcrypt</span><span>RGPD</span><span>HTTPS</span></div>
+      </article>
+
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">🌐</div>
+        <h3>Réseaux &amp; systèmes</h3>
+        <div class="niveau">Intermédiaire</div>
+        <p>Configuration Cisco IOS, routage statique, VLSM, DHCP avec relais, segmentation VLAN, maquettes virtuelles multi-LAN.</p>
+        <div class="tags"><span>Cisco IOS</span><span>VLSM</span><span>DHCP</span><span>TCP/IP</span><span>VMware</span></div>
+      </article>
+
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">🐍</div>
+        <h3>Python &amp; outillage</h3>
+        <div class="niveau">Intermédiaire</div>
+        <p>Scripts d'automatisation : parsing de formats, migration de données, génération de documentation, gestion d'options CLI.</p>
+        <div class="tags"><span>Python 3</span><span>JSON</span><span>Regex</span><span>CLI</span><span>Bash</span></div>
+      </article>
+
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">🧪</div>
+        <h3>Tests &amp; qualité</h3>
+        <div class="niveau">Intermédiaire</div>
+        <p>Tests automatisés en environnement headless sur des stubs DOM : 13 suites de tests de non-régression couvrant les calculs métier.</p>
+        <div class="tags"><span>Tests unitaires</span><span>Headless (gjs)</span><span>Non-régression</span><span>Git</span></div>
+      </article>
+
+      <article class="skill reveal">
+        <div class="ico" aria-hidden="true">🗣️</div>
+        <h3>Soft skills</h3>
+        <div class="niveau">En pratique</div>
+        <p>Documentation pour que mes interlocuteurs comprennent (cahier des charges, guides de code, README), et explication technique en français.</p>
+        <div class="tags"><span>Documentation</span><span>Communication</span><span>Analyse de besoins</span><span>Autonomie</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CERTIFICATIONS ══════════════════ -->
+<section id="certifications">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Certifications</span>
+      <h2>Certifications &amp; diplômes</h2>
+      <p>Les diplômes, certifications et attestations qui valident les compétences — avec l'organisme et l'année.</p>
+    </div>
+
+    <div class="certifs">
+      <article class="certif reveal">
+        <div class="ico" aria-hidden="true">🎓</div>
+        <div>
+          <div class="k">En cours</div>
+          <h3>BTS SIO — option SLAM</h3>
+          <p>Diplôme d'État préparé en alternance de 2025 à 2027 : développement d'applications, bases de données, réseaux et cybersécurité.</p>
+          <div class="tags"><span>Diplôme d'État</span><span>Niveau 5</span><span>2027</span></div>
+        </div>
+      </article>
+
+      <article class="certif reveal">
+        <div class="ico" aria-hidden="true">🏅</div>
+        <div>
+          <div class="k">À compléter</div>
+          <h3>Certifications professionnelles</h3>
+          <p>Cette zone est prête à recevoir les certifications obtenues ou en préparation : organisme, date, compétence validée et lien de vérification.</p>
+          <div class="tags"><span>À ajouter</span><span>Organisme</span><span>Année</span></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="draft-block local-only">
+      <p><span class="draft">À personnaliser</span></p>
+      <p>
+        Remplacez la carte « Certifications professionnelles » par vos certifications réelles
+        (PIX, Cisco Networking Academy, TOEIC, attestations de formation…) avec leur date et,
+        si possible, un lien de vérification.
+      </p>
     </div>
   </div>
 </section>

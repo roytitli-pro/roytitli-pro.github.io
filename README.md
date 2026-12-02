@@ -9,9 +9,12 @@ Site statique de présentation : parcours, projets, compétences et CV.
 | Section | Contenu |
 |---|---|
 | À propos | présentation et méthode de travail |
+| Parcours scolaire | bac général Maths/NSI, BTS SIO SLAM |
+| Parcours professionnel | alternance Otacos, expériences en entreprise et engagement |
+| Projets | Fair'repair (PHP/MySQL), Ma Vie Admin (JavaScript), outillage Python, réseau Cisco, projets BTS |
+| Veille | veille passkeys, authentification et agents IA |
 | Compétences | développement, bases de données, systèmes et réseaux |
-| Projets | Fair'repair (PHP/MySQL), Ma Vie Admin (JavaScript), outillage Python, réseau Cisco, veille technologique, projets BTS |
-| Parcours | formation, alternance et expériences professionnelles |
+| Certifications | diplômes, certifications et attestations |
 | Contact | email, GitHub, LinkedIn et CV en PDF |
 
 ## Stack
