@@ -12,7 +12,7 @@ Site statique de présentation : parcours, projets, compétences et CV.
 | Parcours scolaire | bac général Maths/NSI, BTS SIO SLAM |
 | Parcours professionnel | alternance Otacos, expériences en entreprise et engagement |
 | Projets | Fair'repair (PHP/MySQL), Ma Vie Admin (JavaScript), outillage Python, réseau Cisco, projets BTS |
-| Veille | veille passkeys, authentification et agents IA |
+| Veille | 28 articles clés sur les passkeys, l'authentification et les agents IA, avec image, lien direct et résumé |
 | Compétences | développement, bases de données, systèmes et réseaux |
 | Certifications | diplômes, certifications et attestations |
 | Contact | email, GitHub, LinkedIn et CV en PDF |
@@ -30,6 +30,7 @@ index.html                  page unique
 assets/styles.css           styles et thèmes
 assets/script.js            thème, filtres, navigation, mode édition local
 assets/CV-Roy-Titli.pdf     CV public (sans numéro de téléphone)
+assets/veille/              aperçus des articles de veille
 apps/ma-vie-admin/          Ma Vie Admin, application de démonstration
 code/boite-a-outils/        scripts Python et suites de tests
 code/veille/                veille technologique (passkeys, agents IA)
