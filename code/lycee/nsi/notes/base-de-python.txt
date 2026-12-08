@@ -1,0 +1,65 @@
+from datetime import datetime
+
+date_reference = datetime(2050, 8, 25)
+
+jour_naissance = int(input("Entrez votre jour de naissance : "))
+mois_naissance = int(input("Entrez votre mois de naissance : "))
+annee_naissance = int(input("Entrez votre année de naissance : "))
+
+date_naissance = datetime(annee_naissance, mois_naissance, jour_naissance)
+
+age = date_reference.year - date_naissance.year
+
+if date_reference < datetime(date_reference.year, mois_naissance, jour_naissance):
+    age -= 1
+
+print("Votre âge au 25/08/2050 est de", age, "ans.")
+
+
+# Affichage des entiers pairs de 1 à 3900
+print("Entiers pairs de 1 à 3900 :")
+for i in range(2, 3901, 2):
+    print(i)
+
+
+# Affichage des entiers multiples de 3 entre 0 et 3900 en ordre décroissant
+print("\nEntiers multiples de 3 entre 0 et 3900 (ordre décroissant):")
+for i in range(3900, -1, -3):
+    print(i)
+
+
+
+ n = int(input("Entrez un entier n : "))
+
+# Vérification si n est négatif
+if n < 0:
+    print("La factorielle n'est pas définie pour les entiers négatifs.")
+else:
+    factorielle = 1
+    for i in range(1, n + 1):
+        factorielle *= i
+
+    print(f"{n}! = {factorielle}")
+
+
+n = int(input("Entrez un entier n : "))
+
+def est_premier(nombre):
+    if nombre < 2:
+        return False
+    for i in range(2, nombre):
+        if nombre % i == 0:
+            return False
+    return True
+
+print(f"Vérification si {n} est premier :")
+if est_premier(n):
+    print(f"{n} est un nombre premier.")
+else:
+    print(f"{n} n'est pas un nombre premier.")
+
+print("\nListe des nombres premiers entre 2 et", n, ":")
+for i in range(2, n + 1):
+    if est_premier(i):
+        print(i)
+

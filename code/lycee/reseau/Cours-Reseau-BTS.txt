@@ -1,0 +1,101 @@
+#packet tracer
+#les 3 modes de configuration du cli
+#mode utilisateur : mode de visualisation (peu de ligne de commande)
+#mode privilège: mode de visualisation avancée et des lignes de commandes
+#mode global : configuration admin des routeurs et des switchs 
+
+#comment reconnaitre les modes ?
+#mode utilisateur :					router>
+#mode privilège : 					router#
+#mode global : 						router(config)#
+
+#comment passer d'un mode à l'autre ?
+
+router>enable						#passer en mode privilège
+router#configure terminal			#passer en mode global
+
+router(config) #end					#passer en mode privilège
+router#disable ou exit				#passer en mode utilisateur
+
+#renommer le routeur ou le switch en mode global
+
+hostname xxxxx  (x=saisir)
+
+#configuartion d'une carte réseau sur le routeur en mode global
+
+interface fastethernet 0/0			#séléction de la carte
+ip address XXX.XXX.XXX.XXX.XXX.XXX.XXX.XXX	#saisie de l'@IP et le masque
+no shutdown							#allumer la carte réseau
+
+#configuration d'un service DHCP sur le routeur en mode global
+
+ip dhcp pool XXXX					#création d'un service DHCP
+network XXX.XXX.XXX.XXX.XXX.XXX.XXX.XXX.XXX	#saisie de l'adresse réseau et de masque
+default-router XXX.XXX.XXX #saisie de l'adresse de passerelle
+
+#sauvegarde de la configuration du routeur ou du switch en mode privilège
+
+copy running-config startup-config
+
+#visualisation de la configuration du routeur ou du switch en mode privilège
+
+show startup-config
+
+#Ne pas mettre en static mais en DHCP
+
+#Configuation routage statique sur le routeur en mode global
+
+ip route xxx;xxx;xxx;xxx xxx;xxx;xxx;xxx 	#indiquer l@ reseau , son masque et le next hop
+
+#voir la table de routage en mode privilege
+
+show ip route
+
+#Pour arrêter l'erreur Translating faire 
+
+CTRL + SHIFT + 9
+
+#Pour configurer un agent DHCP pour relayer :
+
+IP HELPER-ADDRESS XXX.XXX.XXX.XXX (mettre adresse IP du routeur sur lequel on à config le serveur dhcp)
+Il faut aussi sur le premier routeur configurer un deuxieme DHCP pour les différents réseaux ou on veut utiliser l'agent de relai.
+
+#ROUTER RIP EN CONFIG #
+
+mettre les réseaux qu'il connait, ne marche que avec un masque par défaut, ex :
+
+network 192.30.0.0 (ne pas mettre de masque)
+
+#router RIP V2 marche avec les sous réseaux
+rajouter comme d'hab avec le v1 mais mettre en plus :
+
+version 2
+no auto-summary
+
+#Pour créer un VLAN 
+
+VLAN XXX (nommer le VLAN)
+
+#Pour selectionner une plage de ports d'un switch 
+
+INTERFACE RANGE FASTETHERNET 0/1-X
+
+#Pour passer les ports selectionner en mode access (Peut transporter 1 VLAN à la fois)
+
+SWITCH PORT MODE ACCESS
+
+#Assigner les ports selectionner à un VLAN
+
+SWITCHPORT ACCESS VLAN XXX
+
+#Pour passer les ports selectionner en mode trunk (Peut transporter plusieurs VLAN à la fois)
+
+SWITCHPORT MODE TRUNK 
+
+#Activer l'encapsulation DOT1Q 
+
+ENCAPSULATION     DOT1Q XXX (mettre nom VLAN cibler)
+
+#Pour créer une sous-interface sur un routeur 
+
+INT FA 0.0.XX (donner un numéro à la sous interface)

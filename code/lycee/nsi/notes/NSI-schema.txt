@@ -1,0 +1,12 @@
+NSI Shéma
+Fonctionnement des ordinateurs: Schéma d'un ordinateur
+
+i) Composant
+1-2-3-4) PCI
+10)socket CPU
+17-18-20-21) Port SATA pour les disque dur
+13) Socket RAM
+16) Ports NUME (SSD)
+25) Pile pour démarrer
+
+

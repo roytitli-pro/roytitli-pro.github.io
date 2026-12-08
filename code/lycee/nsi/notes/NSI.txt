@@ -1,0 +1,27 @@
+Présentation Machine des types de base
+
+1 Représentation des entiers
+a)
+i)
+1024= 2 puissace 10 donc 11 bits
+272= 2 puissance 8 donc 9 bits
+16384= 2 puissance 14 donc 15 bits
+12345= 2 puissance 13 donc 14 bits
+
+ii)
+1024
+-272
+-16384
+12345
+
+iii)
+
+b)
+i) 
+1024(B10)= 1000 000 0000(B2) et 400(B16)
+234(B10)= 1110 1010(B2) et EA(B16)
+11111(B10)= 10 1011 0110 0111(B2) et 2B67(B16)
+-65(B10)= 011 1110+ 000 0001= 001 0100(B2) ET 1x14(B16)
+-32(B10)= 111110+000001= 111 1111(B2) et 1x7F(B16)
+
+ii)
