@@ -1,0 +1,87 @@
+#{
+  padding: 0;
+  margin: 0;
+  box-sizing: boder-box;
+  font-family: century;
+}
+header{
+  background-image: url("raspberry-pi.jpg");
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+.logo{
+  color: #efff;
+  padding: 0px 20px;
+  border: 1px solid #efff;
+  positon: absolute;
+  top: 10px;
+  left: 10,
+  text-transform: uppercasse;
+  text-decoration: none;
+  font-weight: 900;
+}
+ul{
+  list-style: none;
+  float: right;
+  display: flex;
+  margin-top: 20px;
+}
+ul li{
+  text-decoration: none;
+  color: #efff;
+  padding: 10px  20px;
+  text-transformation: uppercasse;
+  border: 1px solid #efff;
+  margin: 10px;
+  font-weight: 500;
+  transformation: 0.6s ease;
+}
+ul li a{
+  background: #efff;
+  color: #000;
+}
+body {
+        font-family: Batang;
+        line-height: 1.6;
+        background-color: #FFF8C9;
+}
+
+head {
+        background-color: #322653;
+}
+
+h1 {
+        background-color: #BEADFA;
+        color: #322653;
+        font-size: 60px;
+}
+
+h2 {
+        color: #8062D6;
+        background-color: #D0BFFF;
+        font-size: 40px;
+}
+
+h3 {
+        text-align: center:
+        color: #000000;
+}
+
+p {
+        color: #392467;
+        font-size: 30px;
+}
+
+.section {
+            margin-bottom: 30px;
+}
+
+.characteristics {
+            font-weight: normal;
+}
+
+.connectivity,
+.common-uses {
+            margin-left: 15px;
+}

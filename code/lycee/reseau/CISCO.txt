@@ -1,0 +1,47 @@
+#PACKET TRACER CISCO
+#LES 3 MODES DE CONFIGURATION DU CLI
+#mode utilisateur: mode de visualisation (peu de ligne de commande)
+#mode privilige: mode de visualisation avancée et des lignes de commande
+#mode global: configuration administrateur des routeurs et des switchs
+
+#comment reconnaître des modes?
+#mode utilisateur:          router>
+#mode privilige:			router#
+#mode global:				router(config)#
+
+#comment passez d'un mode à l'autre?
+
+router>enable				#passer en mode privilige
+router#configure terminal 	#passer en mode global
+
+router(config)#end			#passer en mode privilige
+router#disable ou exit		#passer en mode utilisateur
+
+#renommer le routeur ou le switch en mode global
+hostname XXXX
+#configuration d'une carte réseau sur le routeur en mode global
+
+interface fastethernet 0/0  #SELECTION DE LA CARTE
+ip address XXX.XXX.XXX.XXX  XXX.XXX.XXX.XXX #SASIE LE L'@ip et le masque
+no shutdown			#allumer la carte réseau
+#configuration d'un service DHCP sur le routeur en mode global
+
+ip dhcp pool XXXXXXX		#creation d'un service DHCP
+network XXX.XXX.XXX.XXX XXX.XXX.XXX.XXX  #sasie de l'adress réseau et de masque
+default-router XXX.XXX.XXX.XXX  # sasie de l'adresse de passerelle
+
+#sauvgarde de la configuration du router ou du switch en mode privilige
+
+copy running-config startup-config
+
+#visualisation de la configuration du routeur ou du switch en mode privilige
+
+show startup-config
+
+#configuration routage statique sur routeur en mode global
+
+IP Route XXX.XXX.XXX.XXX XXX.XXX.XXX.XXX XXX.XXX.XXX.XXX  #iNDIQUER L'@ reseau, son masque et le next HOP
+
+#Voir la table de routage en mode privilige
+
+Show IP Route

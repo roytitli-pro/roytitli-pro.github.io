@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Calculatrice</title>
+    <link rel="stylesheet" href="calculatrice.css">  
+    <script defer src="calculatrice.js"></script>
+</head>
+<body>
+    <label> Nombre 1: </label>
+    <input type="text" id="t1" placeholder="saisir un nombre">
+
+    <label> Nombre 2: </label>
+    <input type="text" id="t2" placeholder="saisir un nombre">
+    <br>
+    <div id="operations"> </div>
+        <label> Opération: </label>
+        <button onclick="somme()">+</button>
+        <button onclick="soustraction()">-</button>
+        <button onclick="multiplication()">*</button>
+        <button onclick="division()">/</button>
+        <button onclick="permute()">Permuter</button>
+    </div>
+    <div>
+        <button onclick="parite()">Parité</button>
+        <button onclick="effacer()">Effacer</button>
+    </div>
+    <br>
+    <label> Résultat: </label>
+    <input type="text" name="resultat" id="resultat" readonly>
+    <input type="text" name="parite" id="parite" readonly>
+</body>
+</html>

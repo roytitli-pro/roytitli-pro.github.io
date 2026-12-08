@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Float</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      background: #f5f5f5;
+    }
+
+    header {
+    width: 100%;
+    height: 350px;
+    text-align: center;
+    color: rgb(99, 153, 235);
+    background: url(fond.jpeg) no-repeat center center;
+    background-size: cover;
+    position: relative;
+    padding-top: 80px; 
+    box-sizing: border-box;
+    }
+
+    header h1 {
+    font-size: 50px;
+    margin: 0; 
+    }
+
+    header p {
+    font-size: 20px;
+    margin: 10px 0 0;
+    }
+
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #2e2f2f;
+      display: flex;
+      justify-content: space-between; 
+      align-items: center;
+      padding: 10px 30px;
+      z-index: 10;
+    }
+
+    nav .logo img {
+      height: 50px;
+      border-radius: 5px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f0c040;
+    }
+
+    section {
+    scroll-margin-top: 80px; 
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    }
+
+
+    article {
+      max-width: 900px;
+      margin: 20px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .article-img {
+      float: left;
+      margin: 0 15px 10px 0;
+      border-radius: 8px;
+    }
+
+    .pub {
+      float: right;
+      margin: 0 0 10px 15px;
+      border: 2px solid #333;
+      background: #eee;
+      padding: 5px;
+    }
+
+    .layout {
+      overflow: auto; 
+      margin-top: 30px;
+    }
+
+    .sidebar {
+      float: left;
+      width: 30%;
+      background: #e3f2fd;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    .main-content {
+      float: right;
+      width: 68%;
+      background: #fff3e0;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    footer {
+      clear: both;
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="logo.jpeg" alt="Mon logo">
+      </div>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#services">Mes Services</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <h1>Mon Portfolio</h1>
+    <p>Développeur Web et Applications</p>
+  </header>
+
+  <!-- Nouvelle section Accueil -->
+  <section id="accueil">
+    <h2>Bienvenue sur mon site</h2>
+    <p>
+      Je suis développeur passionné par la création de sites web modernes, 
+      ergonomiques et performants. Explorez mon portfolio pour découvrir 
+      mes projets, mes services et en savoir plus sur moi.
+    </p>
+  </section>
+
+  <article>
+    <h2>Mes services</h2>
+    <p>
+      <img src="https://picsum.photos/200" class="article-img">
+      <img src="https://picsum.photos/200" class="pub">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+      Iusto praesentium voluptatibus incidunt facere, placeat velit pariatur, est harum, tenetur aut reprehenderit dignissimos 
+      itaque odio atque omnis. Aliquam tempora doloremque optio!
+      <br><br>
+      Ici, on utilise <code>float:left</code> pour l'image illustratrice, et
+      <code>float:right</code> pour une publicité. Le texte s'adapte et
+      s'enroule autour de ces éléments, comme dans un vrai article de presse.
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda nostrum iusto eius fugit amet, sapiente ea nobis excepturi sunt quia repellat 
+      omnis itaque nulla nam sint aut veniam beatae nesciunt?
+      L’utilisation de <code>float</code> rend la lecture fluide en intégrant
+      visuellement des éléments dans le flux du texte.
+    </p>
+
+    <div class="layout">
+      <div class="sidebar">
+        <h3>Sidebar</h3>
+        <ul>
+          <li>Catégorie 1</li>
+          <li>Catégorie 2</li>
+          <li>Catégorie 3</li>
+        </ul>
+      </div>
+      <div class="main-content">
+        <h3>Contenu principal</h3>
+        <p>
+          Cette zone représente le contenu principal du site (article, texte, etc.).
+          La colonne bleue (à gauche) est flottée avec <code>float:left</code>,
+          tandis que cette zone est flottée avec <code>float:right</code>.
+        </p>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    &copy; 2025 Mon Site 
+  </footer>
+
+</body>
+</html>
+

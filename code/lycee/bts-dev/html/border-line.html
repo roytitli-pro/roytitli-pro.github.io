@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #2e2f2f;
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;
+            padding: 10px 30px;
+            z-index: 10;
+        }
+
+        nav .logo img {
+            height: 50px;
+            border-radius: 5px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #f0c040;
+        }
+
+        header {
+            width: 100%;
+            height: 600px;
+            text-align: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: url("fond.jpeg") no-repeat center center/cover;
+        }
+
+        header h1 {
+            font-size: 50px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 20px;
+        }
+
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .service {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .service:hover {
+            transform: translateY(-5px);
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+            text-align: left;
+        }
+
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            display: block;
+            width: 100%;
+            background: #2e2f2f;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #f0c040;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="logo.jpeg" alt="Mon logo">
+        </div>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Mes Services</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="accueil">
+        <h1>Mon Portfolio</h1>
+        <p>Développeur Web et Applications</p>
+    </header>
+
+    <!-- À propos -->
+    <section id="about">
+        <h2>À propos de moi</h2>
+        <p>
+            Je suis une étudiante en BTS SIO passionnée par le <b>développement web</b>.
+            J'aime créer des applications modernes, simples et efficaces.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Mes Services</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Développement Web</h3>
+                <p>Création de sites modernes, responsives et performants.</p>
+            </div>
+            <div class="service">
+                <h3>Applications</h3>
+                <p>Développement d'applications simples et efficaces adaptées aux besoins.</p>
+            </div>
+            <div class="service">
+                <h3>Design</h3>
+                <p>Création d'interfaces attractives et intuitives.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <form>
+            <label for="name">Nom :</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Adresse Email :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Votre message :</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archives de code — Lycée &amp; BTS SIO | Roy Titli</title>
+  <meta name="description" content="Archive du code source des projets du lycée et du BTS SIO : Python, HTML/CSS, JavaScript, PHP, SQL, Arduino et réseau Cisco.">
+  <link rel="stylesheet" href="archive.css">
+</head>
+<body>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="back" href="../../index.html">← Portfolio</a>
+      <span class="label">Archives · code source</span>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero wrap">
+      <span class="eyebrow">Lycée · BTS SIO · 2022 – 2026</span>
+      <h1>Le code <span>derrière les projets</span></h1>
+      <p class="lede">
+        Tous les fichiers retrouvés sur mon ordinateur, classés par matière : les scripts Python de NSI,
+        les montages Arduino, les pages HTML/CSS, les exercices JavaScript, le PHP et le SQL du BTS,
+        les maquettes Cisco et le simulateur d'historique. <strong>16 pages sont directement jouables
+        dans le navigateur</strong> ; les autres fichiers sont des sources d'archive à lire ou à exécuter localement.
+      </p>
+      <div class="stats">
+        <div class="stat"><b>16</b><span>démos HTML</span></div>
+        <div class="stat"><b>13</b><span>maquettes Packet Tracer</span></div>
+        <div class="stat"><b>5</b><span>langages &amp; technos</span></div>
+        <div class="stat"><b>2022–26</b><span>années couvertes</span></div>
+      </div>
+
+      <div class="notice">
+        <span class="ico" aria-hidden="true">ℹ️</span>
+        <div>
+          <p><strong>Comment lire cette archive.</strong> Les démos HTML s'ouvrent directement dans le navigateur.
+          Les scripts <code>.py</code> demandent Python 3 (et le module <code>turtle</code> pour les dessins) ;
+          les fichiers <code>.php</code> demandent un serveur local type XAMPP ; les <code>.pkt</code> demandent
+          Cisco Packet Tracer. Les fichiers source restent consultables tels quels, sans modification.</p>
+          <p>Les pages les plus anciennes sont conservées dans leur état d'origine : certaines gardent leurs
+          imperfections de débutant, c'est volontaire. Une version corrigée n'est ajoutée que lorsque
+          l'original ne compile pas.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="wrap" aria-label="Sections de l'archive">
+      <div class="actions" style="padding-top:0">
+        <a class="btn btn-ghost" href="#nsi">01 · NSI</a>
+        <a class="btn btn-ghost" href="#si">02 · SI / Arduino</a>
+        <a class="btn btn-ghost" href="#seconde">03 · Seconde</a>
+        <a class="btn btn-ghost" href="#html">04 · HTML / CSS</a>
+        <a class="btn btn-ghost" href="#js">05 · JavaScript</a>
+        <a class="btn btn-ghost" href="#php">06 · PHP</a>
+        <a class="btn btn-ghost" href="#sql">07 · SQL</a>
+        <a class="btn btn-ghost" href="#reseau">08 · Réseau</a>
+        <a class="btn btn-ghost" href="#python">09 · Python</a>
+      </div>
+    </nav>
+
+    <!-- ═══════════ NSI ═══════════ -->
+    <section class="section wrap" id="nsi">
+      <div class="sec-head">
+        <span class="num">01</span>
+        <h2>NSI — Python &amp; turtle</h2>
+        <span class="sub">Première · spécialité NSI · 5 projets</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Jeu d'esquive</h3>
+            <span class="badge python">Python</span>
+          </div>
+          <p class="desc">
+            Jeu d'arcade en <code>turtle</code> : on déplace un arbre au clavier pour esquiver des boules de feu.
+            Trois vies, score, collisions calculées par distance et nettoyage des projectiles sortis de l'écran.
+            La version finale est accompagnée des premiers prototypes.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">py</span><a href="nsi/jeu-esquive/jeu-esquive-final.py">jeu-esquive-final.py</a><span class="size">version finale</span></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/jeu-esquive/jeu-esquive-v1.py">jeu-esquive-v1.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/jeu-esquive/test.py">test.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/jeu-esquive/projet-nsi.py">projet-nsi.py</a><span class="size">plateau / dessin</span></div>
+            <div class="file"><span class="ext">dir</span><a href="nsi/jeu-esquive/brouillons/testttt.py">brouillons/testttt.py</a></div>
+            <div class="file"><span class="ext">dir</span><a href="nsi/jeu-esquive/brouillons/yefghjbqlbnilzhnoimzk_.py">brouillons/yefgh…_.py</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="nsi/jeu-esquive/jeu-esquive-final.py">Lire le code ↗</a>
+            <span class="btn btn-os">Démo : Python requis</span>
+          </div>
+          <p class="note-inline"><strong>Note :</strong> lancer <code>python jeu-esquive-final.py</code> ouvre une fenêtre turtle.</p>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Drapeaux en turtle</h3>
+            <span class="badge python">Python</span>
+          </div>
+          <p class="desc">
+            Exercices de dessin vectoriel : fonctions réutilisables pour tracer des formes, un triangle,
+            puis composition de drapeaux. Le code sépare les primitives de dessin et les scripts d'appel.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">py</span><a href="nsi/drapeaux/Drapaux.py">Drapaux.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/drapeaux/fonct_pour_dessin.py">fonct_pour_dessin.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/drapeaux/Triangle-turtle.py">Triangle-turtle.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/drapeaux/Turtle.py">Turtle.py</a></div>
+          </div>
+          <div class="actions">
+            <span class="btn btn-os">Démo : Python + turtle</span>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>DM NSI — listes &amp; droites</h3>
+            <span class="badge python">Python</span>
+          </div>
+          <p class="desc">
+            Devoir maison complet : ajout et retrait dans une liste, suppression des doublons,
+            appartenance d'un point à une droite, construction d'une parallèle. Chaque réponse est
+            écrite en Python et commentée.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">txt</span><a href="nsi/dm-nsi/DM-NSI.txt">DM-NSI.txt</a><span class="size">3,6 Ko</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="nsi/dm-nsi/DM-NSI.txt">Lire le corrigé ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Exercices Python</h3>
+            <span class="badge python">Python</span>
+          </div>
+          <p class="desc">
+            Une série d'exercices de première : manipulation de listes et de tuples, feuille d'exercices
+            sur les tableaux, et premier TP découpé en parties.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">py</span><a href="nsi/exercices-python/TD_liste.py">TD_liste.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/exercices-python/TD_tuple.py">TD_tuple.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/exercices-python/feuille_exo1_annexe1.py">feuille_exo1_annexe1.py</a></div>
+            <div class="file"><span class="ext">py</span><a href="nsi/exercices-python/TP1_part1.py">TP1_part1.py</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="nsi/exercices-python/TD_liste.py">Lire un exercice ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Auto-biographie</h3>
+            <span class="badge web">HTML</span>
+          </div>
+          <p class="desc">
+            Ma toute première page web : une biographie avec CSS intégré, image de profil et listes.
+            Le fichier <code>exemple.html</code> est la page modèle qui a servi de point de départ.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="nsi/biographie/Auto-Biographie.html">Auto-Biographie.html</a></div>
+            <div class="file"><span class="ext">html</span><a href="nsi/biographie/exemple.html">exemple.html</a></div>
+            <div class="file"><span class="ext">jpg</span><a href="nsi/biographie/Image.jpg">Image.jpg</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="nsi/biographie/Auto-Biographie.html">Démo ↗</a>
+            <a class="btn btn-ghost" href="nsi/biographie/exemple.html">Page modèle ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ SI / Arduino ═══════════ -->
+    <section class="section wrap" id="si">
+      <div class="sec-head">
+        <span class="num">02</span>
+        <h2>SI — Arduino &amp; Raspberry Pi</h2>
+        <span class="sub">Première · sciences de l'ingénieur · 3 projets</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Capteur de distance HC-SR04</h3>
+            <span class="badge arduino">Arduino</span>
+          </div>
+          <p class="desc">
+            Mesure d'une distance par ultrasons, conversion microsecondes → centimètres et pilotage
+            d'une LED dont le clignotement s'accélère quand un obstacle approche.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">ino</span><a href="si/capteur-distance/SI.ino">SI.ino</a><span class="size">original</span></div>
+            <div class="file"><span class="ext">ino</span><a href="si/capteur-distance/SI-corrige.ino">SI-corrige.ino</a><span class="size">corrigé</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="si/capteur-distance/SI-corrige.ino">Lire la version corrigée ↗</a>
+          </div>
+          <p class="note-inline"><strong>Note :</strong> l'original contient une accolade en trop dans <code>loop()</code> ;
+          <code>SI-corrige.ino</code> remet la structure Arduino standard sans modifier l'original.</p>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Bargraph 5 LED</h3>
+            <span class="badge arduino">Arduino</span>
+          </div>
+          <p class="desc">
+            Lecture d'une tension analogique et allumage progressif d'un bargraph de cinq LED selon
+            des seuils. Conversion de la valeur brute <code>analogRead</code> en tension, puis comparaison.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">ino</span><a href="si/bargraph/Essaie.ino">Essaie.ino</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="si/bargraph/Essaie.ino">Lire le code ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Raspberry Pi</h3>
+            <span class="badge web">HTML</span>
+          </div>
+          <p class="desc">
+            Page de présentation de la carte Raspberry Pi : histoire, caractéristiques, connectique
+            et usages, avec une feuille de style dédiée et une photo du montage.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="si/raspberry-pi/Raspberry-pi.html">Raspberry-pi.html</a></div>
+            <div class="file"><span class="ext">css</span><a href="si/raspberry-pi/style.css">style.css</a></div>
+            <div class="file"><span class="ext">jpg</span><a href="si/raspberry-pi/raspberry-pi.jpg">raspberry-pi.jpg</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="si/raspberry-pi/Raspberry-pi.html">Démo ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ Seconde ═══════════ -->
+    <section class="section wrap" id="seconde">
+      <div class="sec-head">
+        <span class="num">03</span>
+        <h2>Seconde — premier site</h2>
+        <span class="sub">SNT · 1 page</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Site web « Kim Taehyung »</h3>
+            <span class="badge web">HTML / CSS</span>
+          </div>
+          <p class="desc">
+            Mon premier vrai site : une page de fan consacrée à V de BTS, avec biographie, photo,
+            titres et une feuille de style séparée. C'est ici que j'ai découvert la structure HTML,
+            les liens et la mise en page CSS.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="lycee-2nd/site-web-kim/index.html">index.html</a></div>
+            <div class="file"><span class="ext">css</span><a href="lycee-2nd/site-web-kim/style.css">style.css</a></div>
+            <div class="file"><span class="ext">jpg</span><a href="lycee-2nd/site-web-kim/Kim%20Taehyung.jpg">Kim Taehyung.jpg</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="lycee-2nd/site-web-kim/index.html">Démo ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ HTML / CSS ═══════════ -->
+    <section class="section wrap" id="html">
+      <div class="sec-head">
+        <span class="num">04</span>
+        <h2>HTML &amp; CSS — BTS SIO</h2>
+        <span class="sub">Mise en page, float, flexbox, Bootstrap · 5 projets</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Border-line &amp; Float</h3>
+            <span class="badge web">HTML / CSS</span>
+          </div>
+          <p class="desc">
+            Deux exercices historiques de mise en page : bordures, marges, positionnement
+            et flottants (<code>float</code>) avec une feuille <code>floats.css</code> séparée.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/html/border-line.html">border-line.html</a></div>
+            <div class="file"><span class="ext">html</span><a href="bts-dev/html/float.html">float.html</a></div>
+            <div class="file"><span class="ext">css</span><a href="bts-dev/html/floats.css">floats.css</a></div>
+            <div class="file"><span class="ext">jpg</span><a href="bts-dev/html/logo.jpeg">logo.jpeg</a></div>
+            <div class="file"><span class="ext">jpg</span><a href="bts-dev/html/fond.jpeg">fond.jpeg</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/html/border-line.html">Démo border-line ↗</a>
+            <a class="btn btn-primary" href="bts-dev/html/float.html">Démo float ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Test Flexbox</h3>
+            <span class="badge web">Bootstrap</span>
+          </div>
+          <p class="desc">
+            Barre de navigation Bootstrap avec logo, menu repliable et composants de base.
+            Le TP servait à comparer la mise en page flexbox native et les classes utilitaires du framework.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/html/flex-test/index.html">flex-test/index.html</a></div>
+            <div class="file"><span class="ext">jpg</span><a href="bts-dev/html/flex-test/logo.jpeg">logo.jpeg</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/html/flex-test/index.html">Démo ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Garage BMW</h3>
+            <span class="badge web">Bootstrap</span>
+          </div>
+          <p class="desc">
+            Site vitrine de concession BMW : hero plein écran, section « à propos », grille de modèles,
+            formulaire de contact, et deux pages d'authentification (connexion / inscription).
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/html/garage-bmw/website.html">website.html</a><span class="size">accueil</span></div>
+            <div class="file"><span class="ext">html</span><a href="bts-dev/html/garage-bmw/login.html">login.html</a></div>
+            <div class="file"><span class="ext">html</span><a href="bts-dev/html/garage-bmw/register.html">register.html</a></div>
+            <div class="file"><span class="ext">png</span><a href="bts-dev/html/garage-bmw/Bmw.png">Bmw.png</a></div>
+            <div class="file"><span class="ext">png</span><a href="bts-dev/html/garage-bmw/logo.png">logo.png</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/html/garage-bmw/website.html">Démo accueil ↗</a>
+            <a class="btn btn-ghost" href="bts-dev/html/garage-bmw/login.html">Connexion ↗</a>
+            <a class="btn btn-ghost" href="bts-dev/html/garage-bmw/register.html">Inscription ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Portfolio — version 1</h3>
+            <span class="badge web">HTML / CSS</span>
+          </div>
+          <p class="desc">
+            La première version de mon portfolio : bandeau d'accueil, section « à propos », frise
+            chronologique, grille de projets et contact. C'est la base qui a évolué vers le site actuel.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/html/portfolio-v1/index.html">portfolio-v1/index.html</a></div>
+            <div class="file"><span class="ext">css</span><a href="bts-dev/html/portfolio-v1/styles.css">styles.css</a></div>
+            <div class="file"><span class="ext">dir</span><a href="bts-dev/html/portfolio-v1/img/">img/</a><span class="size">4 images</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/html/portfolio-v1/index.html">Démo ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ JavaScript ═══════════ -->
+    <section class="section wrap" id="js">
+      <div class="sec-head">
+        <span class="num">05</span>
+        <h2>JavaScript — exercices &amp; DOM</h2>
+        <span class="sub">BTS SIO · boucles, tableaux, événements · 5 projets</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Calculatrice</h3>
+            <span class="badge web">JavaScript</span>
+          </div>
+          <p class="desc">
+            Calculatrice à deux opérandes : addition, soustraction, multiplication, division,
+            permutation des nombres, parité et remise à zéro. Les fonctions sont appelées par les boutons.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/js/calculatrice/index.html">index.html</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/calculatrice/calculatrice.js">calculatrice.js</a></div>
+            <div class="file"><span class="ext">css</span><a href="bts-dev/js/calculatrice/calculatrice.css">calculatrice.css</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/js/calculatrice/index.html">Démo ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Exercice boucle — catalogue produits</h3>
+            <span class="badge web">JavaScript</span>
+          </div>
+          <p class="desc">
+            Boucles <code>for</code> / <code>while</code>, méthode <code>map</code>, tri à bulles et
+            génération dynamique d'une liste de produits dans le DOM à partir d'un tableau d'objets.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/js/tp-boucle/index.html">index.html</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/tp-boucle/exo.js">exo.js</a></div>
+            <div class="file"><span class="ext">css</span><a href="bts-dev/js/tp-boucle/exo.css">exo.css</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/js/tp-boucle/index.html">Démo ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>TP JavaScript — moyenne, âge, nom</h3>
+            <span class="badge web">JavaScript</span>
+          </div>
+          <p class="desc">
+            Quatre petits programmes déclenchés par des boutons : calcul de moyenne avec mention,
+            test de majorité, saisie nom / prénom et changement de couleur de fond.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/js/tp-js/index.html">index.html</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/tp-js/tp.js">tp.js</a></div>
+            <div class="file"><span class="ext">css</span><a href="bts-dev/js/tp-js/tp.css">tp.css</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/js/tp-js/index.html">Démo ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Switch &amp; tableaux</h3>
+            <span class="badge web">JavaScript</span>
+          </div>
+          <p class="desc">
+            Fiche d'exercices sur les tableaux (ajout, suppression, <code>splice</code>, parcours)
+            et sur <code>switch</code> comparé aux conditions et au ternaire. La page est volontairement
+            vide : tous les exercices s'affichent dans la console du navigateur.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/js/switch/index.html">index.html</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/switch/tab.js">tab.js</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/switch/switch.js">switch.js</a><span class="size">non chargé</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/js/switch/index.html">Démo (console) ↗</a>
+            <a class="btn btn-ghost" href="bts-dev/js/switch/tab.js">Lire tab.js ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>TP Training &amp; scripts console</h3>
+            <span class="badge web">JavaScript</span>
+          </div>
+          <p class="desc">
+            Formulaire de somme à deux champs, plus plusieurs scripts d'entraînement exécutés
+            en console : jeux de nombres, fonctions de calcul et tests de logique.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">html</span><a href="bts-dev/js/console/tp-training.html">tp-training.html</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/console/tp_tranning.js">tp_tranning.js</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/console/calcul-fonctions.js">calcul-fonctions.js</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/console/Jeu.js">Jeu.js</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/console/Royjeutp.js">Royjeutp.js</a></div>
+            <div class="file"><span class="ext">js</span><a href="bts-dev/js/console/test.js">test.js</a></div>
+            <div class="file"><span class="ext">css</span><a href="bts-dev/js/console/tp_tranning.css">tp_tranning.css</a></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="bts-dev/js/console/tp-training.html">Démo ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ PHP ═══════════ -->
+    <section class="section wrap" id="php">
+      <div class="sec-head">
+        <span class="num">06</span>
+        <h2>PHP — gestion d'étudiants</h2>
+        <span class="sub">BTS SIO · sessions, validation, formulaires · 2 fichiers</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Gestion des étudiants</h3>
+            <span class="badge php">PHP</span>
+          </div>
+          <p class="desc">
+            Application PHP pure pour gérer une promotion : ajout d'un étudiant en session,
+            fiche individuelle, âge moyen, répartition par classe et validation serveur du formulaire.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">php</span><a href="bts-dev/php/gestion-etudiants.php">gestion-etudiants.php</a><span class="size">7,8 Ko</span></div>
+            <div class="file"><span class="ext">php</span><a href="bts-dev/php/gabarit-etudiants.php">gabarit-etudiants.php</a><span class="size">4,7 Ko</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="bts-dev/php/gestion-etudiants.php">Voir le code ↗</a>
+            <span class="btn btn-os">Démo : serveur PHP requis</span>
+          </div>
+          <p class="note-inline"><strong>Note :</strong> GitHub Pages n'exécute pas PHP. Pour tester :
+          placer le dossier dans <code>htdocs</code> de XAMPP et ouvrir <code>localhost/…/gestion-etudiants.php</code>.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ SQL ═══════════ -->
+    <section class="section wrap" id="sql">
+      <div class="sec-head">
+        <span class="num">07</span>
+        <h2>SQL — base « cinéma »</h2>
+        <span class="sub">BTS SIO · MySQL · 12 tables</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Base de données cinéma</h3>
+            <span class="badge sql">SQL</span>
+          </div>
+          <p class="desc">
+            Modélisation complète d'une base de gestion de cinéma : films, distributeurs, salles,
+            genres, séances, abonnements, réductions, membres et personnel. Le fichier complet contient
+            aussi un gros jeu de données réelles ; le schéma seul permet de lire la structure rapidement.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">sql</span><a href="bts-sql/cinema-schema.sql">cinema-schema.sql</a><span class="size">schéma seul</span></div>
+            <div class="file"><span class="ext">sql</span><a href="bts-sql/cinema.sql">cinema.sql</a><span class="size">1,4 Mo</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="bts-sql/cinema-schema.sql">Lire le schéma ↗</a>
+            <a class="btn btn-ghost" href="bts-sql/cinema.sql">Télécharger le dump ↗</a>
+          </div>
+          <p class="note-inline"><strong>Tables :</strong> abonnement, distrib, fiche_personne, film, genre,
+          grille_programme, historique_membre, job, membre, personnel, reduction, salle.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ Réseau ═══════════ -->
+    <section class="section wrap" id="reseau">
+      <div class="sec-head">
+        <span class="num">08</span>
+        <h2>Réseau — Cisco &amp; Packet Tracer</h2>
+        <span class="sub">BTS SIO · routage, VLAN, DHCP · 13 maquettes</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Aide-mémoire Cisco IOS</h3>
+            <span class="badge net">Réseau</span>
+          </div>
+          <p class="desc">
+            Notes personnelles de configuration : modes du CLI, interfaces, pools DHCP, relais,
+            VLAN, ports access / trunk, sous-interfaces et différence entre RIPv1 et RIPv2.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">txt</span><a href="reseau/CISCO.txt">CISCO.txt</a><span class="size">aide-mémoire</span></div>
+            <div class="file"><span class="ext">txt</span><a href="reseau/exo.txt">exo.txt</a><span class="size">exercices</span></div>
+            <div class="file"><span class="ext">txt</span><a href="reseau/message.txt">message.txt</a><span class="size">notes</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="reseau/CISCO.txt">Lire l'aide-mémoire ↗</a>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Maquettes Packet Tracer</h3>
+            <span class="badge net">Cisco</span>
+          </div>
+          <p class="desc">
+            Treize topologies montées au fil des TP : routage statique, RIPv1 / RIPv2, VLAN,
+            routage inter-VLAN, liaison série, VLSM et DHCP. Les noms de fichiers ont été normalisés
+            pour rester valides dans un lien web.
+          </p>
+          <div class="pkt-list">
+            <a class="pkt" href="reseau/packet-tracer/01-debut-cisco-packet-tracer.pkt"><span class="n">01</span>Début Cisco</a>
+            <a class="pkt" href="reseau/packet-tracer/02-evaluation-routage-statique-sio1.1.pkt"><span class="n">02</span>Routage statique</a>
+            <a class="pkt" href="reseau/packet-tracer/03-exe.pkt"><span class="n">03</span>Exercice</a>
+            <a class="pkt" href="reseau/packet-tracer/TP02-RIP1.pkt"><span class="n">TP02</span>RIPv1</a>
+            <a class="pkt" href="reseau/packet-tracer/TP03-RIPv2.pkt"><span class="n">TP03</span>RIPv2</a>
+            <a class="pkt" href="reseau/packet-tracer/TP03-RIPv2-1.pkt"><span class="n">TP03</span>RIPv2 (variante)</a>
+            <a class="pkt" href="reseau/packet-tracer/TP04-RIPv2.pkt"><span class="n">TP04</span>RIPv2</a>
+            <a class="pkt" href="reseau/packet-tracer/TP04-RIPv2-1.pkt"><span class="n">TP04</span>RIPv2 (variante)</a>
+            <a class="pkt" href="reseau/packet-tracer/TP06-vlan-a-faire.pkt"><span class="n">TP06</span>VLAN</a>
+            <a class="pkt" href="reseau/packet-tracer/TP09-routage-inter-vlan.pkt"><span class="n">TP09</span>Inter-VLAN</a>
+            <a class="pkt" href="reseau/packet-tracer/TP11-serial-vlan-vlsm-dhcp.pkt"><span class="n">TP11</span>Série / VLSM / DHCP</a>
+            <a class="pkt" href="reseau/packet-tracer/TP11-serial-vlan-vlsm-dhcp-fini.pkt"><span class="n">TP11</span>version finie</a>
+            <a class="pkt" href="reseau/packet-tracer/TP12.pkt"><span class="n">TP12</span>Synthèse</a>
+          </div>
+          <div class="actions">
+            <span class="btn btn-os">Démo : Cisco Packet Tracer requis</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ Python ═══════════ -->
+    <section class="section wrap" id="python">
+      <div class="sec-head">
+        <span class="num">09</span>
+        <h2>Python — structures de données</h2>
+        <span class="sub">Mini projet · 1 fichier</span>
+      </div>
+      <div class="grid">
+
+        <article class="item">
+          <div class="item-top">
+            <h3>Simulateur d'historique de navigation</h3>
+            <span class="badge python">Python</span>
+          </div>
+          <p class="desc">
+            Reproduction du fonctionnement « précédent / suivant » d'un navigateur : une pile arrière,
+            une page courante et une file avant, implémentées avec <code>deque</code> pour rester en
+            temps constant. Chaque opération vérifie ses invariants avec des assertions.
+          </p>
+          <div class="files">
+            <div class="file"><span class="ext">py</span><a href="simulateur/Mini-projet.py">Mini-projet.py</a><span class="size">3,6 Ko</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="simulateur/Mini-projet.py">Lire le code ↗</a>
+            <span class="btn btn-os">Démo : Python requis</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Archive de code — Roy Titli · lycée &amp; BTS SIO</span>
+      <span><a href="../../index.html">Retour au portfolio ↗</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

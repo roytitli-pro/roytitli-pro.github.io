@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio – Roy Titli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <!-- remplacer par un logo-->
+      <a class="brand" href="#home">Roy Titli</a>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Hello<span class="dot">•</span></p>
+          <h1>I'm Titli<br><span class="accent">Software Developer</span></h1>
+          <p class="lead">I build modern web apps with clean UI and delightful UX.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#projects">Got a project?</a>
+            <a class="btn btn--ghost" href="#resume">My resume</a>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><span>120+</span><small>Completed<br>Projects</small></div>
+            <div class="kpi"><span>95%</span><small>Client<br>satisfaction</small></div>
+            <div class="kpi"><span>10+</span><small>Years of<br>experience</small></div>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="img/portrait.png" alt="Portrait">
+        </div>
+      </div>
+      <!-- remplacer une section compétences-->
+      <div class="tech-strip">
+        <div class="container tech__inner">
+          <span>HTML5</span><span>CSS</span><span>Javascript</span><span>Node.js</span>
+          <span>React</span><span>Git</span><span>Github</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About me</h2>
+      <p>I started my software journey from high school. I love building delightful products with clean code and modern UX.</p>
+    </section>
+
+    <section id="timeline" class="timeline container">
+      <h2>Scolarité & Parcours Pro</h2>
+      <div class="timeline__item">
+        <div class="timeline__date">2025</div>
+        <div class="timeline__content">
+          <h3>BTS SIO</h3>
+          <p>Développement d'applications web et ERP scolaire.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__date">2024</div>
+        <div class="timeline__content">
+          <h3>Bac Général – Scientifique</h3>
+          <p>Option Maths et Sciences Informatiques.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__date">2022</div>
+        <div class="timeline__content">
+          <h3>Stage – Développeur Junior</h3>
+          <p>Outil de gestion interne en PHP/MySQL, interface moderne et responsive.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Mes Projets</h2>
+      <div class="projects__grid">
+        <article class="project-card">
+          <img src="img/project1.jpg" alt="Projet 1">
+          <h3>ERP Scooters</h3>
+          <p>ERP complet pour la gestion production/vente/location/sav.</p>
+          <a href="#" class="btn btn--ghost">Voir plus</a>
+        </article>
+        <article class="project-card">
+          <img src="img/project2.jpg" alt="Projet 2">
+          <h3>Portfolio React</h3>
+          <p>Site portfolio moderne en React, routing et animations.</p>
+          <a href="#" class="btn btn--ghost">Voir plus</a>
+        </article>
+        <article class="project-card">
+          <img src="img/project3.jpg" alt="Projet 3">
+          <h3>Application Mobile</h3>
+          <p>App Flutter pour réservation et suivi d’une flotte.</p>
+          <a href="#" class="btn btn--ghost">Voir plus</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact__inner">
+        <h2>Contact</h2>
+        <p>N’hésitez pas à me contacter pour vos projets ou collaborations.</p>
+        <form class="contact-form">
+          <input type="text" placeholder="Votre nom" required>
+          <input type="email" placeholder="Votre email" required>
+          <textarea rows="5" placeholder="Votre message" required></textarea>
+          <button type="submit" class="btn btn--primary">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2025 Roy Titli — Tous droits réservés</p>
+      <div class="socials">
+        <!-- remplacer par des icônes -->
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter/X</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

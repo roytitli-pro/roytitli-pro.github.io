@@ -1,0 +1,20 @@
+body {
+    background-color:grey; 
+} 
+button{ 
+    height: 200px; 
+    width: 250px; 
+    border-radius: 25X;  
+    background-color : black;  
+    COLOR: White;  
+    margin: 30px;  
+    border: 2px solid white; 
+    transition: 0.25; 
+    font-size: 2em;  
+    }
+button:hover {
+    background-color: white;
+    color: black; 
+    border: 2px solid black; 
+    transition: 150ms; 
+}

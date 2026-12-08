@@ -33,8 +33,23 @@ assets/CV-Roy-Titli.pdf     CV public (sans numéro de téléphone)
 assets/veille/              aperçus des articles de veille
 apps/ma-vie-admin/          Ma Vie Admin, application de démonstration
 code/boite-a-outils/        scripts Python et suites de tests
+code/lycee/                 archives du lycée et du BTS SIO (sources + démos)
 code/veille/                veille technologique (passkeys, agents IA)
 ```
+
+## Archives du code
+
+Le dossier [`code/lycee/`](code/lycee/index.html) rassemble les projets réalisés
+au lycée et durant le BTS SIO : Python/NSI, Arduino, HTML/CSS, JavaScript, PHP,
+SQL et maquettes Cisco Packet Tracer. La page d'index donne pour chaque projet
+les liens vers le code source et, quand c'est possible, une démo directement
+jouable dans le navigateur.
+
+Les démos HTML fonctionnent sans serveur. En revanche, les scripts Python
+demandent un interpréteur, les fichiers PHP un serveur local (XAMPP) et les
+fichiers `.pkt` Cisco Packet Tracer. Les sources originales sont conservées ;
+lorsqu'un fichier ne compilait pas, une version corrigée est ajoutée à côté
+sans modifier l'original.
 
 ## Lancer en local
 

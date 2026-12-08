@@ -1,0 +1,115 @@
+configuration de R1
+
+enable
+configure terminal
+
+hostname R1
+interface fastethernet 0/0
+ip address 172.16.6.254 255.255.255.0
+no shutdown
+exit
+
+interface fastethernet0/1
+ip address 172.16.7.129 255.255.255.252
+no shutdown
+exit
+ip route 172.16.4.0 255.255.255.0 172.16.7.130
+ip route 172.16.7.0 255.255.255.128 172.16.7.130
+ip route 172.16.0.0 255.255.252.0 172.16.7.130
+ip route 172.16.7.132 255.255.255.252 172.16.7.130
+ip route 172.16.7.136 255.255.255.252 172.16.7.130
+
+do copy running-config startup-config
+
+
+
+
+
+
+configuration de R2
+
+enable
+configure terminal
+
+hostname R2
+interface fastethernet 0/0
+ip address 172.16.5.254 255.255.254.0
+no shutdown
+exit
+
+interface fastethernet0/1
+ip address 172.16.7.130 255.255.255.252
+no shutdown
+exit
+
+interface fastethernet 1/0
+ip address 172.16.7.133 255.255.255.252
+no shutdown
+exit
+
+ip route 172.16.0.0 255.255.252.0 172.16.7.134
+ip route 172.16.6.0 255.255.255.0 172.16.7.129
+ip route 172.16.7.0 255.255.255.128 172.16.7.134
+ip route 172.16.7.136 255.255.255.252 172.16.7.134
+
+do copy running-config startup-config
+
+
+
+
+
+configuration de R3
+
+enable
+configure terminal
+
+hostname R3
+interface fastethernet 0/0
+ip address 172.16.7.126 255.255.255.128
+no shutdown
+exit
+
+interface fastethernet0/1
+ip address 172.16.7.137 255.255.255.252
+no shutdown
+exit
+
+interface fastethernet 1/0
+ip address 172.16.7.137 255.255.255.252
+no shutdown
+exit
+
+ip route 172.16.0.0 255.255.252.0 172.16.7.138
+ip route 172.16.4.0 255.255.254.0 172.16.7.133
+ip route 172.16.6.0 255.255.255.0 172.16.7.133
+ip route 172.16.7.128 255.255.255.252 172.16.7.133
+
+do copy running-config startup-config
+
+
+
+
+
+configuration de R4
+
+enable
+configure terminal
+
+hostname R4
+interface fastethernet 0/0
+ip address 172.16.3.254 255.255.254.0
+no shutdown
+exit
+
+interface fastethernet0/1
+ip address 172.16.7.138 255.255.252.0
+no shutdown
+exit
+
+ip route 172.16.4.0 255.255.254.0 172.16.7.137
+ip route 172.16.6.0 255.255.255.0 172.16.7.137
+ip route 172.16.7.0 255.255.255.128 172.16.7.137
+ip route 172.16.7.128 255.255.255.252 172.16.7.137
+ip route 172.16.7.132 255.255.255.252 172.16.7.137
+
+do copy running-config startup-config
