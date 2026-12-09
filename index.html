@@ -169,7 +169,7 @@
         </div>
         <div class="fact">
           <div class="k">Langues</div>
-          <div class="v" data-edit>Bengali · Anglais · Hindi · Espagnol<small>Bengali langue maternelle · Anglais C1 · Hindi B2 · Espagnol B1</small></div>
+          <div class="v" data-edit>Bengali · Anglais · Hindi · Espagnol<small>Bengali langue maternelle · Anglais B2 (Cambridge, 2025) · Hindi B2 · Espagnol B1</small></div>
         </div>
         <div class="fact">
           <div class="k">Objectif</div>
@@ -326,7 +326,7 @@
             <span class="stat">2 273 lignes</span>
             <span class="stat">8 modules</span>
             <span class="stat">0 dépendance</span>
-            <span class="stat">13 suites de tests</span>
+            <span class="stat">15 suites de tests</span>
           </div>
           <div class="tags">
             <span>JavaScript</span><span>localStorage</span><span>Graphiques SVG</span><span>Export CSV</span><span>Génération PDF</span>
@@ -356,7 +356,7 @@
             questions en JSON. Zéro dépendance, tout dans le navigateur.
           </p>
           <div class="stats">
-            <span class="stat">80+ questions</span>
+            <span class="stat">78 questions</span>
             <span class="stat">6 catégories</span>
             <span class="stat">0 dépendance</span>
             <span class="stat">2 modes</span>
@@ -488,7 +488,7 @@
           </p>
           <div class="stats">
             <span class="stat">739 lignes Python</span>
-            <span class="stat">13 suites de tests</span>
+            <span class="stat">15 suites de tests</span>
             <span class="stat">5 options CLI</span>
           </div>
           <div class="tags">
@@ -517,7 +517,7 @@
           </p>
           <div class="stats">
             <span class="stat">3 LAN + NAT</span>
-            <span class="stat">7 maquettes Packet Tracer</span>
+            <span class="stat">13 fichiers Packet Tracer</span>
             <span class="stat">VLSM /24 /25 /30</span>
           </div>
           <div class="tags">
@@ -713,7 +713,7 @@
           <div class="stats">
             <span class="stat">148 lignes</span>
             <span class="stat">9 sections</span>
-            <span class="stat">12+ maquettes Packet Tracer</span>
+            <span class="stat">13 fichiers Packet Tracer</span>
           </div>
           <div class="tags"><span>VLAN</span><span>Trunk / Dot1Q</span><span>DHCP relay</span><span>RIP</span><span>Cisco IOS</span></div>
           <div class="links">
@@ -836,8 +836,8 @@
             La plupart des applications de gestion personnel demandent un compte et/envoyent des données
             sensibles sur un serveur. Celle-ci refuse ce compromis : un seul fichier HTML, aucune
             installation, aucune connexion. Tout est stocké dans le navigateur et exportable en un clic.
-            La contrainte « zéro dépendance » m'a obligée à écrire moi-même les graphiques et
-            l'export PDF — ce qui est le meilleur exercice de JavaScript que j'aie fait.
+            La contrainte « zéro dépendance » m'a obligé à écrire moi-même les graphiques, et à
+            passer par l'impression du navigateur pour l'export PDF — ce qui est le meilleur exercice de JavaScript que j'aie fait.
           </p>
 
           <h4>Les huit modules</h4>
@@ -861,7 +861,7 @@
           <h4>Tests</h4>
           <p>
             Une appli de 2 000 lignes sans tests est une appli qui casse. J'ai donc écrit
-            <strong>13 suites de tests automatisés</strong> qui tournent sans navigateur : le script de
+            <strong>15 suites de tests automatisés</strong> qui tournent sans navigateur : le script de
             l'application est extrait, chargé dans un environnement simulé (faux DOM, faux
             <code>localStorage</code>), puis les calculs métier sont vérifiés un par un — reste du mois,
             barre de budget, dépôts, épargne sur livret, récapitulatif de séances. Une commande
@@ -883,7 +883,7 @@
 
           <h4>Ce que fait l'application</h4>
           <ul class="bul">
-            <li><strong>80+ questions</strong> réparties en six catégories : développement, bases de données, réseaux, systèmes, sécurité, méthodes.</li>
+            <li><strong>78 questions</strong> réparties en six catégories : développement, bases de données, réseaux, systèmes, sécurité, méthodes.</li>
             <li><strong>Deux modes</strong> : quiz (10 questions aléatoires) et flashcards (question → révélation de la réponse).</li>
             <li><strong>Score par catégorie</strong> et meilleur score persistant dans <code>localStorage</code>.</li>
             <li><strong>Import de questions personnelles</strong> au format JSON, avec validation.</li>
@@ -1095,10 +1095,11 @@
 
           <h4>La progression Packet Tracer</h4>
           <p>
-            Douze maquettes classées par niveau : routage statique sur des topologies de 3 à
+            Treize fichiers Packet Tracer, sept TP distincts avec leurs variantes, classés par
+            niveau : routage statique sur des topologies de 3 à
             5 réseaux, puis RIP v1 et v2, puis VLAN, ports <em>access</em> et <em>trunk</em> avec
             encapsulation 802.1Q, puis routage inter-VLAN par sous-interfaces, et enfin
-            VLSM + DHCP + liaison série. Ces maquettes sont un bac à sable : on casse
+            VLSM + DHCP + liaison série. Ces fichiers sont un bac à sable : on casse
             la configuration, on la répare, on recommence sans risquer la machine réelle.
           </p>
 
@@ -1812,7 +1813,7 @@
       <article class="skill reveal">
         <div class="ico" aria-hidden="true">🧪</div>
         <h3>Tests &amp; qualité</h3>
-        <p>Tests automatisés en environnement headless sur des stubs DOM : 13 suites de tests de non-régression couvrant les calculs métier.</p>
+        <p>Tests automatisés en environnement headless sur des stubs DOM : 15 suites de tests de non-régression couvrant les calculs métier.</p>
         <div class="tags"><span>Tests unitaires</span><span>Headless (gjs)</span><span>Non-régression</span><span>Git</span></div>
       </article>
 
